@@ -1,21 +1,23 @@
-# Al Emadian
-
-**You build the models. I'll get businesses to use them.**
+<a href="https://alemadian.com"><picture><source type="image/avif" srcset="assets/alemadian-com.avif"><img src="assets/alemadian-com.jpg" width="100%" alt="Al Emadian. You build the models. I'll get businesses to use them. A flight through my website, from my portrait into my eye, over a city at dusk, past a marble machine and a field of stars, to a person made of glass who waits for somebody to press Approve."></picture></a>
 
 I've spent 20 years in sales and operations. Today I run national partnerships for Amazon Key across Canada, and my team works with AI I built myself.
 
-<a href="https://alemadian.com"><img src="assets/fact-check-me.jpg" width="100%" alt="The fact-check page on my website. Somebody typed that Al trained a frontier model. The answer is unsupported, and the metal type on the wall now says no proof for that."></a>
+### What I've built
 
-Say anything about me at **[alemadian.com](https://alemadian.com)**, true or false. My fact-checker looks for the proof, and if there isn't any, it tells you.
+**[Nightly Lead Hunter](https://alemadian.com/#night)**<br>
+Every weekday, before I'm up, four AI agents search for the customers I should say hello to next. One of them has a single job, which is to prove the others wrong. Built with Claude Opus, MCP and the Salesforce API.
 
-### The code behind it
+**[Self-Shipping Loop](https://alemadian.com/#shipping)**<br>
+A bug report goes in and a tested fix comes out. Five automatic checks try to find something wrong with it, and nothing goes live until a person says yes. Built with Claude Code, Amazon Bedrock, AWS Lambda and Playwright.
 
-**[claimcheck](https://github.com/alemadian/claimcheck)** checks a claim against its sources. It shows you the passage that backs the claim up, or says that nothing does. This is what runs on my website.
+**[Memory Engine](https://alemadian.com/#memory)**<br>
+It keeps 729 memories, brings back the five that matter most and tells me which one an answer came from. I wrote it from scratch, in about 1,170 lines of code. Built with embeddings, hybrid search, reranking and SQLite.
 
-**[pincite](https://github.com/alemadian/pincite)** answers questions from a fixed set of documents and points to the exact passage. It's built on Cohere's models, and every change is tested for accuracy, safety and speed.
+**[Agent Harness](https://alemadian.com/#harness)**<br>
+The engine several of my systems run on, backed by 1,508 tests. It can prepare work and check it. It can't send anything out until a person says yes. Built with the Claude Agent SDK, Amazon Bedrock, MCP and Slack.
 
-**[qa-eval-harness](https://github.com/alemadian/qa-eval-harness)** grades AI answers that cite their sources. It prints the bad scores right next to the good ones.
+### Code you can read
 
-All three come from one idea. An AI should show you where an answer came from, or tell you it doesn't know.
+**[claimcheck](https://github.com/alemadian/claimcheck)** tests a claim against its sources. **[pincite](https://github.com/alemadian/pincite)** finds the exact passage behind an answer, on Cohere's models. **[qa-eval-harness](https://github.com/alemadian/qa-eval-harness)** grades AI answers and shows its worst scores, too.
 
 [alemadian.com](https://alemadian.com) &nbsp;&middot;&nbsp; [LinkedIn](https://www.linkedin.com/in/alemadian) &nbsp;&middot;&nbsp; [Texera](https://texera.ca) &nbsp;&middot;&nbsp; Toronto, Canada
