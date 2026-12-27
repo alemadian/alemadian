@@ -1,4 +1,4 @@
-<a href="https://alemadian.com"><picture><source type="image/avif" srcset="assets/alemadian-com.avif"><img src="assets/alemadian-com.jpg" width="100%" alt="Al Emadian. You build the models. I'll get businesses to use them. A flight through my website, from my portrait into my eye, over a city at dusk, past a marble machine and a field of stars, to a person made of glass who waits for somebody to press Approve."></picture></a>
+<a href="https://alemadian.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/alemadian-com.jpg"><img src="assets/alemadian-com.svg" width="100%" alt="Al Emadian. You build the models. I'll get businesses to use them. A flight through my website, from my portrait into my eye, over a city at dusk, past a marble machine and a field of stars, to a person made of glass who waits for somebody to press Approve."></picture></a>
 
 I run national partnerships for Amazon Key across Canada, and I build AI agents for sales and operations work.
 
