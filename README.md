@@ -1,6 +1,6 @@
 <a href="https://alemadian.com"><picture><source type="image/avif" srcset="assets/alemadian-com.avif"><img src="assets/alemadian-com.jpg" width="100%" alt="Al Emadian. You build the models. I'll get businesses to use them. A flight through my website, from my portrait into my eye, over a city at dusk, past a marble machine and a field of stars, to a person made of glass who waits for somebody to press Approve."></picture></a>
 
-I've spent 20 years in sales and operations. Today I run national partnerships for Amazon Key across Canada, and my team works with AI I built myself.
+I run national partnerships for Amazon Key across Canada, and I build AI agents for sales and operations work.
 
 ### What I've built
 
